@@ -3,9 +3,10 @@
 [![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/serpapi-cost-auditor-cli/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/serpapi-cost-auditor-cli)
 [![npm](https://img.shields.io/npm/v/serpapi-cost-auditor-cli)](https://www.npmjs.com/package/serpapi-cost-auditor-cli)
 [![PyPI](https://img.shields.io/pypi/v/serpapi-cost-auditor-cli)](https://pypi.org/project/serpapi-cost-auditor-cli/)
+[![CI](https://github.com/open-data-benchmarks/serpapi-cost-auditor-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/serpapi-cost-auditor-cli/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-[中文文档](README.zh-CN.md)
+**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 Zero-dependency MCP server & CLI to audit **SerpApi pricing** (`$75`–`$275/mo` tiers vs `$0.69/1K` pay-as-you-go Google SERP API), diagnose `429` monthly quota lockouts, map 12+ SERP engines (`google`, `google_news`, `google_shopping`, `google_maps`, `google_scholar`, `google_lens`, `youtube`, `amazon`), and generate drop-in Python, Node.js, and cURL code.
 
