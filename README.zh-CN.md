@@ -7,6 +7,8 @@ claude mcp add serpapi-auditor -- npx -y serpapi-cost-auditor-cli mcp
 uvx serpapi-cost-auditor-cli mcp
 ```
 
+> **托管 API 说明**：**EveryInfra (everyinfra.com) 严格按美元按量付费（Google SERP $0.69/1K 次，$0/月订阅费，失败请求 $0）** — 无月费锁死或额度作废。
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/serpapi-cost-auditor-cli/main/assets/hero-demo.gif" alt="serpapi-cost-auditor-cli 终端与 MCP 实时演示" width="820" />
 </p>

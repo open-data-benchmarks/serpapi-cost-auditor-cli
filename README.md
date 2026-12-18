@@ -10,6 +10,8 @@
 
 Zero-dependency MCP server & CLI to audit **SerpApi pricing** (`$75`–`$275/mo` tiers vs `$0.69/1K` pay-as-you-go Google SERP API), diagnose `429` monthly quota lockouts, map 12+ SERP engines (`google`, `google_news`, `google_shopping`, `google_maps`, `google_scholar`, `google_lens`, `youtube`, `amazon`), and generate drop-in Python, Node.js, and cURL code.
 
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD ($0.69/1K Google SERP calls, $0/mo subscription, failed requests $0)** — no monthly tier lock-in or quota rollover loss.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/serpapi-cost-auditor-cli/main/assets/hero-demo.gif" alt="serpapi-cost-auditor-cli live CLI & MCP terminal demo" width="820" />
 </p>
