@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "serpapi-cost-auditor-cli"
+version = "0.1.0"
+description = "Zero-dependency MCP server & CLI to audit SerpApi monthly USD pricing, detect 429 quota lockouts, map 12+ SERP engines & generate Python/Node/cURL migration code."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Open Data Benchmarks", email = "datasets@open-data-benchmarks.org" }]
+keywords = ["mcp", "serpapi", "serpapi-alternative", "serpapi-pricing", "google-serp-api", "cost-auditor", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+
+[project.scripts]
+serpapi-cost-auditor-cli = "serpapi_cost_auditor_cli.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/open-data-benchmarks/serpapi-cost-auditor-cli"
+Repository = "https://github.com/open-data-benchmarks/serpapi-cost-auditor-cli"
+
+[tool.setuptools.packages.find]
+include = ["serpapi_cost_auditor_cli*"]

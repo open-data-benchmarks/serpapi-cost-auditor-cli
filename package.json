@@ -1,0 +1,59 @@
+{
+  "name": "serpapi-cost-auditor-cli",
+  "version": "0.1.0",
+  "mcpName": "io.github.open-data-benchmarks/serpapi-cost-auditor-cli",
+  "description": "Zero-dependency MCP server & CLI to audit SerpApi monthly USD pricing, detect 429 quota lockouts, map 12+ SERP engines & generate Python/Node/cURL migration code.",
+  "type": "module",
+  "main": "src/auditor.js",
+  "bin": {
+    "serpapi-cost-auditor-cli": "bin/serpapi-cost-auditor-cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "Dockerfile",
+    "glama.json",
+    "LICENSE",
+    "README.md",
+    "README.zh-CN.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "modelcontextprotocol",
+    "serpapi",
+    "serpapi-alternative",
+    "serpapi-pricing",
+    "google-serp-api",
+    "serp-api",
+    "web-search-api",
+    "cost-auditor",
+    "tco-calculator",
+    "code-generator",
+    "web-scraping",
+    "seo-api",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "ai-agents",
+    "cli",
+    "python"
+  ],
+  "author": "Open Data Benchmarks <datasets@open-data-benchmarks.org>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-data-benchmarks/serpapi-cost-auditor-cli.git"
+  },
+  "homepage": "https://github.com/open-data-benchmarks/serpapi-cost-auditor-cli",
+  "bugs": {
+    "url": "https://github.com/open-data-benchmarks/serpapi-cost-auditor-cli/issues"
+  }
+}

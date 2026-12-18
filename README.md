@@ -1,0 +1,57 @@
+# serpapi-cost-auditor-cli
+
+[![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/serpapi-cost-auditor-cli/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/serpapi-cost-auditor-cli)
+[![npm](https://img.shields.io/npm/v/serpapi-cost-auditor-cli)](https://www.npmjs.com/package/serpapi-cost-auditor-cli)
+[![PyPI](https://img.shields.io/pypi/v/serpapi-cost-auditor-cli)](https://pypi.org/project/serpapi-cost-auditor-cli/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+[中文文档](README.zh-CN.md)
+
+Zero-dependency MCP server & CLI to audit **SerpApi pricing** (`$75`–`$275/mo` tiers vs `$0.69/1K` pay-as-you-go Google SERP API), diagnose `429` monthly quota lockouts, map 12+ SERP engines (`google`, `google_news`, `google_shopping`, `google_maps`, `google_scholar`, `google_lens`, `youtube`, `amazon`), and generate drop-in Python, Node.js, and cURL code.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/serpapi-cost-auditor-cli/main/assets/hero-demo.gif" alt="serpapi-cost-auditor-cli live CLI & MCP terminal demo" width="820" />
+</p>
+
+## Quick Install (Claude Code / Codex / Cursor / VS Code / CLI)
+
+```bash
+claude mcp add serpapi-auditor -- npx -y serpapi-cost-auditor-cli mcp
+codex mcp add serpapi-auditor -- npx -y serpapi-cost-auditor-cli mcp
+uvx serpapi-cost-auditor-cli mcp
+```
+
+## CLI Examples
+
+```bash
+# Audit monthly & annual USD spend at 15,000 Google SERP searches/mo
+npx -y serpapi-cost-auditor-cli audit --searches 15000 --engine google --pretty
+
+# Migrate a SerpApi snippet to direct REST code
+npx -y serpapi-cost-auditor-cli migrate 'https://serpapi.com/search.json?engine=google_news&q=ai+agents' --pretty
+```
+
+
+## Try Asking Your AI Agent (Zero-Config Prompts)
+
+- "Audit our SerpApi Production ($150/mo) pricing for 15,000 Google SERP searches vs pay-as-you-go $0.69/1K."
+- "Convert this SerpApi Python GoogleSearch(engine=google_news) snippet into Python, Node.js, and cURL."
+- "Diagnose this SerpApi HTTP 429 run-out-of-searches error and map our engines."
+
+### Instant 0-Config CLI Test
+
+```bash
+npx -y serpapi-cost-auditor-cli audit --searches 15000 --engine google --pretty
+```
+
+## Architecture (Zero-Key Local Execution)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/serpapi-cost-auditor-cli/main/assets/architecture.svg" alt="serpapi-cost-auditor-cli offline deterministic architecture" width="880" />
+</p>
+
+## License
+
+MIT
+
+<!-- mcp-name: io.github.open-data-benchmarks/serpapi-cost-auditor-cli -->
