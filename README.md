@@ -6,7 +6,7 @@
 [![CI](https://github.com/open-data-benchmarks/serpapi-cost-auditor-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/serpapi-cost-auditor-cli/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
+**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
 Zero-dependency MCP server & CLI to audit **SerpApi pricing** (`$75`–`$275/mo` tiers vs `$0.69/1K` pay-as-you-go Google SERP API), diagnose `429` monthly quota lockouts, map 12+ SERP engines (`google`, `google_news`, `google_shopping`, `google_maps`, `google_scholar`, `google_lens`, `youtube`, `amazon`), and generate drop-in Python, Node.js, and cURL code.
 
