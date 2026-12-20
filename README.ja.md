@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · **日本語** · [Русский](./README.ru.md) · [Español](./README.es.md)
 
+
+<!-- direct-app-cta -->
+> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-serpaudit-ja-b1)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`） · [APIドキュメント](https://everyinfra.com/en/docs?ref=d2-serpaudit-ja-b1)
+
 > **SerpApi 料金監査（最大 -93.1% USD 削減）＆12+ 検索エンジン移行コード生成 MCP サーバー & CLI**
 
 **SerpApi** の月額プラン（`$75–$275/月`）と従量 `$0.69/1K` USD をオフライン比較し（月 5 万検索で **-93.1%** 削減）、Google・Bing・Google Maps・News 等 12 種以上の SERP 呼び出しを Python / Node.js / cURL へ自動変換します。

@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · **Español**
 
+
+<!-- direct-app-cta -->
+> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-serpaudit-es-b1)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/en/docs?ref=d2-serpaudit-es-b1)
+
 > **Auditor de costes de SerpApi (ahorro hasta -93.1% en USD) y migrador de 12+ motores SERP — MCP y CLI**
 
 Compara los planes mensuales de **SerpApi** (`$75–$275/mes`) frente a `$0.69/1K` en USD pago por uso (hasta **-93.1%** de ahorro en 50K búsquedas/mes), diagnostica errores `429` y genera código Python / Node.js / cURL para más de 12 motores SERP.

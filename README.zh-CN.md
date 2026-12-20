@@ -1,5 +1,9 @@
 # serpapi-cost-auditor-cli
 
+
+<!-- direct-app-cta -->
+> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-serpaudit-zh-b1) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`） · [API 文档](https://everyinfra.com/en/docs?ref=d2-serpaudit-zh-b1)
+
 零依赖 **SerpApi 成本审计与 Google SERP API 迁移 MCP Server & CLI**（Node.js + Python 双栈），精准测算 SerpApi 月费档位（\$75–\$275/月）与按量 \$0.69/千次 差价，映射 12+ 搜索引擎并一键生成 Python/Node/cURL 迁移代码。
 
 ```bash

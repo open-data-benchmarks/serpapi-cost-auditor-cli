@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · **Русский** · [Español](./README.es.md)
 
+
+<!-- direct-app-cta -->
+> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-serpaudit-ru-b1)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/en/docs?ref=d2-serpaudit-ru-b1)
+
 > **Аудитор стоимости SerpApi (экономия до -93.1% в USD) и мигратор 12+ SERP-движков — MCP и CLI**
 
 Локально сравнивает подписки **SerpApi** (`$75–$275/мес`) с оплатой за запрос `$0.69/1K` USD (экономия до **-93.1%** на 50K запросов/мес), разбирает ошибки `429` и генерирует код миграции Python / Node.js / cURL для 12+ поисковых движков.
