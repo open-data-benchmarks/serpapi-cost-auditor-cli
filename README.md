@@ -77,6 +77,11 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/serpapi-cost-auditor-cli/main/assets/architecture.svg" alt="serpapi-cost-auditor-cli offline deterministic architecture" width="880" />
 </p>
 
+## Related Migration & Benchmark Guides
+
+- [DataForSEO Alternatives for Search & SERP Pipelines](https://everyinfra.com/en/blog/dataforseo-alternatives?ref=d2-serp-cli-b1) — Pay-per-success USD comparison without monthly minimums.
+- [Exa vs Tavily Search API Comparison](https://everyinfra.com/en/blog/exa-vs-tavily-search-api-comparison?ref=d2-serp-cli-b1) — Latency, freshness, and AI-agent search retrieval benchmark.
+
 ## License
 
 MIT
