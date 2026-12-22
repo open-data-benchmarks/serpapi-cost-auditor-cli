@@ -54,6 +54,6 @@ npx -y serpapi-cost-auditor-cli migrate "https://serpapi.com/search.json?engine=
 
 ## Безопасность, тарифы USD и лицензия
 
-Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (121 платформа / 871 метод, `$0/мес` минимум, ошибки `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-serpaudit-b-b2) · [Регистрация](https://everyinfra.com/app?ref=d2-serpaudit-b-b2).
+Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (145 платформ / 1,269 возможностей / 17 AI-инструментов поиска): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-serpaudit-b-b2) · [Регистрация](https://everyinfra.com/app?ref=d2-serpaudit-b-b2).
 
 <!-- mcp-name: io.github.open-data-benchmarks/serpapi-cost-auditor-cli -->
