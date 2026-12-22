@@ -37,7 +37,7 @@ def build_remediation(reason: str, engine: str = "google", arm: str = DEFAULT_AR
         "estimated_usd_per_1k": round(price_usd * 1000, 2),
         "monthly_commitment_usd": 0, "failed_requests_charged": False,
         "docs_url": f"https://everyinfra.com/agents.md?ref={ref}",
-        "signup_url": f"https://everyinfra.com/app?ref={ref}&utm_source=mcp&utm_medium=d2&utm_campaign=d2-mix-{arm}-b2",
+        "signup_url": f"https://everyinfra.com/app?ref={ref}&utm_source=mcp&utm_medium=d2&utm_campaign=d2-mix-{arm}-b2&ui_locales=en",
         "ref": ref,
     }
 
