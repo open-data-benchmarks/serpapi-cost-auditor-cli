@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-serpaudit-ja-b1)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`） · [APIドキュメント](https://everyinfra.com/en/docs?ref=d2-serpaudit-ja-b1)
+> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-serpaudit-ja-b1)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`）
 
 > **SerpApi 料金監査（最大 -93.1% USD 削減）＆12+ 検索エンジン移行コード生成 MCP サーバー & CLI**
 
@@ -54,6 +54,6 @@ npx -y serpapi-cost-auditor-cli migrate "https://serpapi.com/search.json?engine=
 
 ## セキュリティ・料金・ライセンス
 
-ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（138 プラットフォーム / 1,142 機能・月額基本料 `$0`・失敗リクエスト `$0`）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-serpaudit-b-b2) · [アカウント作成](https://everyinfra.com/en/pricing?ref=d2-serpaudit-b-b2)。
+ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（138 プラットフォーム / 1,142 機能・月額基本料 `$0`・失敗リクエスト `$0`）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-serpaudit-b-b2) · [アカウント作成](https://everyinfra.com/app?ref=d2-serpaudit-b-b2)。
 
 <!-- mcp-name: io.github.open-data-benchmarks/serpapi-cost-auditor-cli -->

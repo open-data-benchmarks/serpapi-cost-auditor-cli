@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-serpaudit-ru-b1)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/en/docs?ref=d2-serpaudit-ru-b1)
+> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-serpaudit-ru-b1)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/app?ref=d2-serpaudit-ru-b1)
 
 > **Аудитор стоимости SerpApi (экономия до -93.1% в USD) и мигратор 12+ SERP-движков — MCP и CLI**
 
@@ -54,6 +54,6 @@ npx -y serpapi-cost-auditor-cli migrate "https://serpapi.com/search.json?engine=
 
 ## Безопасность, тарифы USD и лицензия
 
-Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (121 платформа / 871 метод, `$0/мес` минимум, ошибки `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-serpaudit-b-b2) · [Регистрация](https://everyinfra.com/en/pricing?ref=d2-serpaudit-b-b2).
+Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (121 платформа / 871 метод, `$0/мес` минимум, ошибки `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-serpaudit-b-b2) · [Регистрация](https://everyinfra.com/app?ref=d2-serpaudit-b-b2).
 
 <!-- mcp-name: io.github.open-data-benchmarks/serpapi-cost-auditor-cli -->
