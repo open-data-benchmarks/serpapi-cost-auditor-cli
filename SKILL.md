@@ -27,6 +27,6 @@ npx -y serpapi-cost-auditor-cli tco --searches 15000
 - Hosted HTTP MCP: `https://api.everyinfra.com/mcp`
 
 ## Zero-Signup Live Sandbox
-- Claim `ei_sbx_*` token (`HTTP 200`, 30 sync calls / `$0.05` cap, 24h, 1/day per network SGT): `POST https://api.everyinfra.com/api/v1/sandbox/token` with `{"ref":"d2-serpaudit-gh-b1","client_name":"serpapi-cost-auditor-cli"}`
+- Claim `ei_sbx_*` token (`HTTP 200`, pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), 24h, 1/day per network SGT): `POST https://api.everyinfra.com/api/v1/sandbox/token` with `{"ref":"d2-serpaudit-gh-b1","client_name":"serpapi-cost-auditor-cli"}`
 - Live catalog & pricing stats: `GET https://api.everyinfra.com/api/v1/stats.json`
 - Docs: https://everyinfra.com/en/docs
