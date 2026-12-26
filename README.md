@@ -3,7 +3,7 @@
 [![npm](https://img.shields.io/npm/v/serpapi-cost-auditor-cli)](https://www.npmjs.com/package/serpapi-cost-auditor-cli) [![PyPI](https://img.shields.io/pypi/v/serpapi-cost-auditor-cli)](https://pypi.org/project/serpapi-cost-auditor-cli/) [![CI](https://github.com/open-data-benchmarks/serpapi-cost-auditor-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/serpapi-cost-auditor-cli/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `SerpApi $75-$275/mo tiers & Google AI Overview / eBay 503 spikes` → **Audit monthly SERP TCO locally & switch to `$0.69/1K` pay-as-you-go USD (`176` platforms / `1,785` capabilities + `17` AI search tools)**.
+**Pain → Fix:** `SerpApi $75-$275/mo tiers & Google AI Overview / eBay 503 spikes` → **Audit monthly SERP TCO locally & switch to `$0.69/1K` pay-as-you-go USD (`176` platforms / `1,818` capabilities + `17` AI search tools)**.
 
 ```bash
 npx -y serpapi-cost-auditor-cli audit --monthly-calls 50000
@@ -11,7 +11,7 @@ export EVERYINFRA_API_KEY="ei_live_paste_key"
 curl -sS -X POST https://api.everyinfra.com/api/v1/social -H "Authorization: Bearer $EVERYINFRA_API_KEY" -H "Content-Type: application/json" -d '{"platform":"keywords","action":"ideas","params":{"keywords":["serp api pricing"]}}'
 ```
 
-> **Run line 3 in 30s (2 ways):** **[No-Signup Key from $10 (`/en/prepaid`) →](https://everyinfra.com/en/prepaid?ref=d2-pf-serp-b1)** (instant key after payment, no account needed; agents read [`auth.md`](https://everyinfra.com/auth.md)) · or **[Sign-In Console (`/app`) →](https://everyinfra.com/app?ref=d2-serpaudit-app-b2&ui_locales=en)** (`$0/mo` USD pay-as-you-go from `$0.56/1K`, Failed sync calls aren't charged). Neutral MIT tool: 100% local & ad-free on clean `200 OK` runs.
+> **Run line 3 in 30s (2 ways):** **[No-Signup Key from $10 (`/en/prepaid`) →](https://everyinfra.com/en/prepaid?ref=d2-pf-serp-b1)** (instant key after payment, no account needed; agents read [`auth.md`](https://everyinfra.com/auth.md)) · or **[Sign-In Console (`/app`) →](https://everyinfra.com/app?ref=d2-serpaudit-app-b2&ui_locales=en)** (`$0/mo` USD pay-as-you-go from `$0.56/1K`, Failed synchronous calls are not charged). Neutral MIT tool: 100% local & ad-free on clean `200 OK` runs.
 [![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/serpapi-cost-auditor-cli/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/serpapi-cost-auditor-cli)
 
 <p align="center">
@@ -88,7 +88,7 @@ MIT
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**176 platforms / 1,785 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-serpaudit-g1-b2&ui_locales=en)):
+Verified against EveryInfra's live catalog (**176 platforms / 1,818 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-serpaudit-g1-b2&ui_locales=en)):
 
 - [SerpApi Google AI Overview Pricing & Migration Guide (2026)](https://everyinfra.com/en/blog/serpapi-google-ai-overview-pricing-migration?ref=d2-serpaudit-g1-b2)
 - [SerpApi eBay 503 & Google AI Overview 400 Failover API](https://everyinfra.com/en/blog/serpapi-ebay-503-ai-overview-400-failover-api?ref=d2-serpaudit-g1-b2)
