@@ -83,9 +83,10 @@ def migrate_serpapi_code(snippet: str, arm: str = DEFAULT_ARM) -> dict:
     query = urllib.parse.unquote(qm.group(1)) if qm else "coffee shops austin"
     mapped = ENGINE_MAP.get(engine, ENGINE_MAP["google"])
     if mapped["endpoint"] == "/api/v1/search":
-        payload = {"tool": mapped["tool"], "query": query, **mapped.get("extra", {})}
+        param_key = "url" if mapped["tool"] == "lens" else "q"
+        payload = {"tool": mapped["tool"], "params": {param_key: query, **mapped.get("extra", {})}}
     else:
-        payload = {"platform": mapped["platform"], "action": mapped["action"], "keyword": query}
+        payload = {"platform": mapped["platform"], "action": mapped["action"], "params": {"keyword": query}}
     pj = json.dumps(payload)
     return {
         "detected_engine": engine, "detected_query": query,

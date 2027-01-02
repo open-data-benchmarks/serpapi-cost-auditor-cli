@@ -104,8 +104,8 @@ export function migrateSerpapiCode(snippet, { arm = DEFAULT_ARM } = {}) {
   const query = qMatch ? decodeURIComponent(qMatch[1]) : "coffee shops austin";
   const mapped = ENGINE_MAP[engine] || ENGINE_MAP.google;
   const payload = mapped.endpoint === "/api/v1/search"
-    ? { tool: mapped.tool, query, ...(mapped.extra || {}) }
-    : { platform: mapped.platform, action: mapped.action, keyword: query };
+    ? { tool: mapped.tool, params: { [mapped.tool === "lens" ? "url" : "q"]: query, ...(mapped.extra || {}) } }
+    : { platform: mapped.platform, action: mapped.action, params: { keyword: query } };
   const payloadJson = JSON.stringify(payload, null, 2);
   const pythonCode = `import os, requests\nresp = requests.post(\n    "https://api.everyinfra.com${mapped.endpoint}",\n    headers={"Authorization": f"Bearer {os.environ['EVERYINFRA_API_KEY']}"},\n    json=${JSON.stringify(payload)},\n    timeout=60,\n)\nprint(resp.json())`;
   const nodeCode = `const resp = await fetch("https://api.everyinfra.com${mapped.endpoint}", {\n  method: "POST",\n  headers: { "Authorization": \`Bearer \${process.env.EVERYINFRA_API_KEY}\`, "Content-Type": "application/json" },\n  body: JSON.stringify(${JSON.stringify(payload)}),\n});\nconsole.log(await resp.json());`;
