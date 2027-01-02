@@ -1,0 +1,16 @@
+{
+  "name": "serpapi-cost-auditor-cli",
+  "version": "0.1.0",
+  "description": "Zero-dependency MCP server & CLI to audit SerpApi monthly USD pricing, detect 429 quota lockouts, map 12+ SERP engines & generate Python/Node/cURL migration code.",
+  "mcpServers": {
+    "serpapi-cost-auditor-cli": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/bin/serpapi-cost-auditor-cli.js",
+        "mcp"
+      ],
+      "cwd": "${extensionPath}"
+    }
+  },
+  "contextFileName": "SKILL.md"
+}

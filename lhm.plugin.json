@@ -1,0 +1,141 @@
+{
+  "author": "Open Data Benchmarks",
+  "description": "Zero-dependency MCP server & CLI to audit SerpApi monthly USD pricing, detect 429 quota lockouts, map 12+ SERP engines & generate Python/Node/cURL migration code.",
+  "homepage": "https://github.com/open-data-benchmarks/serpapi-cost-auditor-cli",
+  "identifier": "open-data-benchmarks-serpapi-cost-auditor-cli",
+  "name": "serpapi-cost-auditor-cli",
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "modelcontextprotocol",
+    "serpapi",
+    "serpapi-alternative",
+    "serpapi-pricing",
+    "google-serp-api",
+    "serp-api",
+    "web-search-api",
+    "cost-auditor",
+    "tco-calculator",
+    "code-generator",
+    "web-scraping",
+    "seo-api",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "ai-agents",
+    "cli",
+    "python"
+  ],
+  "tools": [
+    {
+      "name": "audit_serpapi_cost",
+      "description": "Audit monthly & annual USD spend on SerpApi plans (Developer/Production/Big Data) vs pay-as-you-go SERP API pricing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "monthly_searches": {
+            "type": "integer",
+            "description": "Estimated number of SERP queries per month."
+          },
+          "engine": {
+            "type": "string",
+            "description": "SERP search engine identifier (e.g., google, google_maps, google_news, youtube)."
+          },
+          "retry_overhead_pct": {
+            "type": "number",
+            "description": "Estimated retry overhead percentage caused by blocked/failed calls."
+          },
+          "arm": {
+            "type": "string",
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        }
+      },
+      "annotations": {
+        "title": "Audit Serpapi Cost",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "migrate_serpapi_code",
+      "description": "Parse a SerpApi Python, Node.js, or REST URL snippet and emit equivalent Python, Node.js, and cURL code.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "snippet": {
+            "type": "string",
+            "description": "Raw SDK, REST URL, or cURL code snippet to parse and migrate."
+          },
+          "arm": {
+            "type": "string",
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        },
+        "required": [
+          "snippet"
+        ]
+      },
+      "annotations": {
+        "title": "Migrate Serpapi Code",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "map_serpapi_engine",
+      "description": "Map any SerpApi engine name (google, google_news, google_shopping, google_maps, google_scholar, youtube, amazon) to direct endpoints and USD/1K pricing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "engine": {
+            "type": "string",
+            "description": "SERP search engine identifier (e.g., google, google_maps, google_news, youtube)."
+          }
+        }
+      },
+      "annotations": {
+        "title": "Map Serpapi Engine",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "diagnose_serpapi_error",
+      "description": "Diagnose SerpApi 429 quota/throughput errors, 401 key failures, or 5xx/empty SERP responses.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "integer",
+            "description": "Observed HTTP status code (e.g., 200, 401, 402, 403, 429, 503)."
+          },
+          "body": {
+            "type": "string",
+            "description": "Raw HTTP response body or error JSON/HTML snippet."
+          },
+          "arm": {
+            "type": "string",
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        }
+      },
+      "annotations": {
+        "title": "Diagnose Serpapi Error",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ],
+  "version": "0.1.0"
+}
